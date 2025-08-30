@@ -1,0 +1,35 @@
+<svg width="1200" height="800" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#f8f9fa" stroke="#dee2e6" stroke-width="2"/>
+  <text x="600" y="30" text-anchor="middle" font-family="Arial" font-size="14" fill="#333">Green Stay - Rentals Wireframe A</text>
+  
+  <!-- Header -->
+  <rect x="20" y="50" width="1160" height="50" fill="#e9ecef" stroke="#adb5bd"/>
+  <text x="50" y="80" font-family="Arial" font-size="12">Header Navigation</text>
+  
+  <!-- Page Title -->
+  <rect x="20" y="120" width="1160" height="60" fill="#d4edda" stroke="#28a745"/>
+  <text x="50" y="155" font-family="Arial" font-size="16" font-weight="bold">Page Title + Search Bar</text>
+  
+  <!-- Sidebar Filters -->
+  <rect x="20" y="200" width="280" height="580" fill="#fff3cd" stroke="#ffc107"/>
+  <text x="50" y="230" font-family="Arial" font-size="14" font-weight="bold">Filters Sidebar</text>
+  <text x="50" y="250" font-family="Arial" font-size="12">- Price Range</text>
+  <text x="50" y="270" font-family="Arial" font-size="12">- Location</text>
+  <text x="50" y="290" font-family="Arial" font-size="12">- Amenities</text>
+  <text x="50" y="310" font-family="Arial" font-size="12">- Energy Features</text>
+  <text x="50" y="330" font-family="Arial" font-size="12">- Accessibility</text>
+  <text x="50" y="360" font-family="Arial" font-size="12">Active Filters</text>
+  
+  <!-- Map -->
+  <rect x="320" y="200" width="860" height="280" fill="#d1ecf1" stroke="#17a2b8"/>
+  <text x="750" y="340" text-anchor="middle" font-family="Arial" font-size="16">Interactive Map</text>
+  
+  <!-- Results Grid -->
+  <text x="320" y="510" font-family="Arial" font-size="14" font-weight="bold">Results (12 found) - Sort dropdown</text>
+  <rect x="320" y="530" width="270" height="120" fill="#f8d7da" stroke="#dc3545"/>
+  <rect x="610" y="530" width="270" height="120" fill="#f8d7da" stroke="#dc3545"/>
+  <rect x="900" y="530" width="280" height="120" fill="#f8d7da" stroke="#dc3545"/>
+  <rect x="320" y="660" width="270" height="120" fill="#f8d7da" stroke="#dc3545"/>
+  <rect x="610" y="660" width="270" height="120" fill="#f8d7da" stroke="#dc3545"/>
+  <rect x="900" y="660" width="280" height="120" fill="#f8d7da" stroke="#dc3545"/>
+</svg>

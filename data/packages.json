@@ -1,0 +1,65 @@
+[
+  {
+    "id": "basic",
+    "name": "Asosiy Paket",
+    "price": 150,
+    "duration": "2 kun",
+    "description": "Ekologik turizm bilan tanishish uchun ideal paket",
+    "features": [
+      "Ekologik joy ijara",
+      "Mahalliy transport",
+      "Asosiy ovqatlanish",
+      "Ekologik maslahatlar"
+    ],
+    "color": "emerald"
+  },
+  {
+    "id": "medium",
+    "name": "O'rta Paket",
+    "price": 350,
+    "duration": "5 kun",
+    "description": "Kengaytirilgan ekologik tajriba va sayohat",
+    "features": [
+      "Premium ekologik joylashuv",
+      "EV transport xizmati",
+      "Barcha ovqatlar (organic)",
+      "Mahalliy ekologik tour",
+      "Spa va wellness",
+      "24/7 qo'llab-quvvatlash"
+    ],
+    "popular": true,
+    "color": "blue"
+  },
+  {
+    "id": "premium",
+    "name": "Premium Paket",
+    "price": 750,
+    "duration": "7 kun",
+    "description": "Eng yaxshi ekologik dam olish tajribasi",
+    "features": [
+      "Luxury eco resort",
+      "Shaxsiy EV driver",
+      "Chef tomonidan tayyorlangan ovqatlar",
+      "Maxsus ekologik masterklasslar",
+      "Premium spa va wellness",
+      "Shaxsiy ekologik maslahatchi",
+      "Barcha qo'shimcha faoliyatlar"
+    ],
+    "color": "purple"
+  },
+  {
+    "id": "custom",
+    "name": "Maxsus Paket",
+    "price": null,
+    "duration": "Moslashtirilgan",
+    "description": "Sizning ehtiyojlaringizga moslashtirilgan maxsus paket",
+    "features": [
+      "To'liq moslashtirilgan dastur",
+      "Shaxsiy maslahatlar",
+      "Maxsus joy tanlash",
+      "Individual qulayliklar",
+      "Flexible muddat"
+    ],
+    "color": "orange"
+  }
+]

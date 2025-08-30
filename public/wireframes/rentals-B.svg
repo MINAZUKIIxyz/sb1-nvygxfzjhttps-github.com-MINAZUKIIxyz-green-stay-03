@@ -1,0 +1,34 @@
+<svg width="1200" height="800" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#f8f9fa" stroke="#dee2e6" stroke-width="2"/>
+  <text x="600" y="30" text-anchor="middle" font-family="Arial" font-size="14" fill="#333">Green Stay - Rentals Wireframe B</text>
+  
+  <!-- Header -->
+  <rect x="20" y="50" width="1160" height="50" fill="#e9ecef" stroke="#adb5bd"/>
+  <text x="50" y="80" font-family="Arial" font-size="12">Header Navigation</text>
+  
+  <!-- Horizontal Filters -->
+  <rect x="20" y="120" width="1160" height="80" fill="#fff3cd" stroke="#ffc107"/>
+  <text x="50" y="140" font-family="Arial" font-size="12" font-weight="bold">Horizontal Filter Bar</text>
+  <text x="50" y="160" font-family="Arial" font-size="10">Price | Location | Type | Amenities | Quick Filters</text>
+  <text x="50" y="180" font-family="Arial" font-size="10">Active: Toshkent, Solar, $50-150 [Clear All]</text>
+  
+  <!-- List View -->
+  <rect x="20" y="220" width="580" height="560" fill="#e2e3e5" stroke="#6c757d"/>
+  <text x="50" y="250" font-family="Arial" font-size="14" font-weight="bold">List View (8 results)</text>
+  
+  <!-- Individual listing items -->
+  <rect x="40" y="270" width="540" height="60" fill="#f8d7da" stroke="#dc3545"/>
+  <text x="50" y="305" font-family="Arial" font-size="10">Rental Card (horizontal)</text>
+  
+  <rect x="40" y="340" width="540" height="60" fill="#f8d7da" stroke="#dc3545"/>
+  <rect x="40" y="410" width="540" height="60" fill="#f8d7da" stroke="#dc3545"/>
+  <rect x="40" y="480" width="540" height="60" fill="#f8d7da" stroke="#dc3545"/>
+  <rect x="40" y="550" width="540" height="60" fill="#f8d7da" stroke="#dc3545"/>
+  <rect x="40" y="620" width="540" height="60" fill="#f8d7da" stroke="#dc3545"/>
+  <rect x="40" y="690" width="540" height="60" fill="#f8d7da" stroke="#dc3545"/>
+  
+  <!-- Map (Larger) -->
+  <rect x="620" y="220" width="560" height="560" fill="#d1ecf1" stroke="#17a2b8"/>
+  <text x="900" y="500" text-anchor="middle" font-family="Arial" font-size="18">Large Interactive Map</text>
+  <text x="900" y="520" text-anchor="middle" font-family="Arial" font-size="12">with rental markers</text>
+</svg>

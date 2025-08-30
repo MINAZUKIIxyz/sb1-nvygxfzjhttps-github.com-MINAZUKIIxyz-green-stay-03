@@ -1,0 +1,236 @@
+[
+  {
+    "id": "eco-villa-tashkent",
+    "name": "Tashkent Eco Villa",
+    "city": "Toshkent",
+    "lat": 41.2995,
+    "lng": 69.2401,
+    "nightlyPrice": 120,
+    "photos": [
+      "/images/rentals/eco-villa-tashkent-1.jpg",
+      "/images/rentals/eco-villa-tashkent-2.jpg"
+    ],
+    "amenities": ["wifi", "kitchen", "parking", "garden"],
+    "energyFeatures": ["solar", "water-saving", "ev-charging"],
+    "accessibilityFeatures": ["wheelchair-access", "visual-aid"],
+    "rating": 4.8,
+    "description": "Zamonaviy ekologik villa quyosh energiyasi va suv tejash tizimlari bilan.",
+    "maxGuests": 6,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  {
+    "id": "green-house-samarkand",
+    "name": "Samarkand Green House",
+    "city": "Samarqand",
+    "lat": 39.6270,
+    "lng": 66.9750,
+    "nightlyPrice": 95,
+    "photos": [
+      "/images/rentals/green-house-samarkand-1.jpg",
+      "/images/rentals/green-house-samarkand-2.jpg"
+    ],
+    "amenities": ["wifi", "kitchen", "garden", "terrace"],
+    "energyFeatures": ["solar", "water-saving"],
+    "accessibilityFeatures": ["wheelchair-access"],
+    "rating": 4.6,
+    "description": "Samarqand markazida joylashgan ekologik uy tarixiy joylar yaqinida.",
+    "maxGuests": 4,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  {
+    "id": "sustainable-stay-bukhara",
+    "name": "Bukhara Sustainable Stay",
+    "city": "Buxoro",
+    "lat": 39.7747,
+    "lng": 64.4286,
+    "nightlyPrice": 85,
+    "photos": [
+      "/images/rentals/sustainable-stay-bukhara-1.jpg",
+      "/images/rentals/sustainable-stay-bukhara-2.jpg"
+    ],
+    "amenities": ["wifi", "kitchen", "parking", "garden", "terrace"],
+    "energyFeatures": ["solar", "water-saving", "energy-efficient"],
+    "accessibilityFeatures": ["visual-aid", "hearing-aid"],
+    "rating": 4.7,
+    "description": "Buxoro qadimiy shahrida barqaror turizm uchun mo'ljallangan joy.",
+    "maxGuests": 8,
+    "bedrooms": 4,
+    "bathrooms": 3
+  },
+  {
+    "id": "eco-apartment-tashkent-2",
+    "name": "Tashkent Eco Apartment",
+    "city": "Toshkent",
+    "lat": 41.3111,
+    "lng": 69.2797,
+    "nightlyPrice": 75,
+    "photos": [
+      "/images/rentals/eco-apartment-tashkent-1.jpg"
+    ],
+    "amenities": ["wifi", "kitchen", "parking"],
+    "energyFeatures": ["energy-efficient", "water-saving"],
+    "accessibilityFeatures": ["wheelchair-access"],
+    "rating": 4.4,
+    "description": "Shahar markazida joylashgan zamonaviy ekologik apartment.",
+    "maxGuests": 2,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  {
+    "id": "mountain-eco-lodge",
+    "name": "Chimgan Mountain Lodge",
+    "city": "Chimgon",
+    "lat": 41.6000,
+    "lng": 70.0167,
+    "nightlyPrice": 140,
+    "photos": [
+      "/images/rentals/mountain-eco-lodge-1.jpg",
+      "/images/rentals/mountain-eco-lodge-2.jpg"
+    ],
+    "amenities": ["wifi", "kitchen", "parking", "garden", "terrace", "fireplace"],
+    "energyFeatures": ["solar", "water-saving", "ev-charging", "energy-efficient"],
+    "accessibilityFeatures": ["wheelchair-access", "visual-aid", "hearing-aid"],
+    "rating": 4.9,
+    "description": "Tog'larda joylashgan to'liq ekologik lodge barcha qulayliklar bilan.",
+    "maxGuests": 10,
+    "bedrooms": 5,
+    "bathrooms": 4
+  },
+  {
+    "id": "heritage-eco-home-samarkand",
+    "name": "Samarkand Heritage Eco Home",
+    "city": "Samarqand",
+    "lat": 39.6542,
+    "lng": 66.9597,
+    "nightlyPrice": 110,
+    "photos": [
+      "/images/rentals/heritage-eco-home-1.jpg"
+    ],
+    "amenities": ["wifi", "kitchen", "garden", "terrace", "library"],
+    "energyFeatures": ["solar", "water-saving", "energy-efficient"],
+    "accessibilityFeatures": ["wheelchair-access", "visual-aid"],
+    "rating": 4.8,
+    "description": "Samarqand an'anaviy me'morchiligi va zamonaviy ekologik texnologiyalar.",
+    "maxGuests": 6,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  {
+    "id": "oasis-eco-camp-bukhara",
+    "name": "Bukhara Desert Oasis",
+    "city": "Buxoro",
+    "lat": 39.6400,
+    "lng": 64.4200,
+    "nightlyPrice": 65,
+    "photos": [
+      "/images/rentals/oasis-eco-camp-1.jpg"
+    ],
+    "amenities": ["wifi", "garden", "terrace", "outdoor-kitchen"],
+    "energyFeatures": ["solar", "water-saving"],
+    "accessibilityFeatures": ["wheelchair-access"],
+    "rating": 4.3,
+    "description": "Sahrodagi ekologik kamp tabiiy muhitda dam olish uchun.",
+    "maxGuests": 4,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  {
+    "id": "modern-green-flat-tashkent",
+    "name": "Modern Green Flat",
+    "city": "Toshkent",
+    "lat": 41.2856,
+    "lng": 69.2034,
+    "nightlyPrice": 90,
+    "photos": [
+      "/images/rentals/modern-green-flat-1.jpg"
+    ],
+    "amenities": ["wifi", "kitchen", "parking", "gym"],
+    "energyFeatures": ["energy-efficient", "water-saving", "ev-charging"],
+    "accessibilityFeatures": ["wheelchair-access", "visual-aid", "hearing-aid"],
+    "rating": 4.5,
+    "description": "Zamonaviy ekologik kvartira barcha qulayliklar va texnologiyalar bilan.",
+    "maxGuests": 3,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  {
+    "id": "valley-eco-retreat-chimgan",
+    "name": "Chimgan Valley Retreat",
+    "city": "Chimgon",
+    "lat": 41.5800,
+    "lng": 70.0200,
+    "nightlyPrice": 160,
+    "photos": [
+      "/images/rentals/valley-eco-retreat-1.jpg",
+      "/images/rentals/valley-eco-retreat-2.jpg"
+    ],
+    "amenities": ["wifi", "kitchen", "parking", "garden", "terrace", "spa"],
+    "energyFeatures": ["solar", "water-saving", "ev-charging", "energy-efficient"],
+    "accessibilityFeatures": ["wheelchair-access", "visual-aid", "hearing-aid"],
+    "rating": 4.9,
+    "description": "Premium ekologik dam olish markazi vodiyda joylashgan.",
+    "maxGuests": 12,
+    "bedrooms": 6,
+    "bathrooms": 5
+  },
+  {
+    "id": "traditional-eco-house-samarkand",
+    "name": "Traditional Eco House",
+    "city": "Samarqand",
+    "lat": 39.6400,
+    "lng": 66.9750,
+    "nightlyPrice": 70,
+    "photos": [
+      "/images/rentals/traditional-eco-house-1.jpg"
+    ],
+    "amenities": ["wifi", "kitchen", "garden", "courtyard"],
+    "energyFeatures": ["solar", "water-saving"],
+    "accessibilityFeatures": ["wheelchair-access"],
+    "rating": 4.2,
+    "description": "An'anaviy uslubdagi ekologik uy hovli va bog' bilan.",
+    "maxGuests": 5,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  {
+    "id": "silk-road-eco-hostel",
+    "name": "Silk Road Eco Hostel",
+    "city": "Buxoro",
+    "lat": 39.7800,
+    "lng": 64.4100,
+    "nightlyPrice": 45,
+    "photos": [
+      "/images/rentals/silk-road-eco-hostel-1.jpg"
+    ],
+    "amenities": ["wifi", "kitchen", "garden", "library", "common-area"],
+    "energyFeatures": ["solar", "energy-efficient"],
+    "accessibilityFeatures": ["wheelchair-access", "visual-aid"],
+    "rating": 4.1,
+    "description": "Ipak yo'li bo'ylab sayohatchilar uchun ekologik hostel.",
+    "maxGuests": 20,
+    "bedrooms": 8,
+    "bathrooms": 6
+  },
+  {
+    "id": "luxury-eco-penthouse",
+    "name": "Tashkent Eco Penthouse",
+    "city": "Toshkent",
+    "lat": 41.3200,
+    "lng": 69.2500,
+    "nightlyPrice": 200,
+    "photos": [
+      "/images/rentals/luxury-eco-penthouse-1.jpg",
+      "/images/rentals/luxury-eco-penthouse-2.jpg"
+    ],
+    "amenities": ["wifi", "kitchen", "parking", "terrace", "spa", "gym", "concierge"],
+    "energyFeatures": ["solar", "water-saving", "ev-charging", "energy-efficient", "smart-home"],
+    "accessibilityFeatures": ["wheelchair-access", "visual-aid", "hearing-aid"],
+    "rating": 5.0,
+    "description": "Eng yuqori darajadagi ekologik penthouse barcha premium xizmatlari bilan.",
+    "maxGuests": 8,
+    "bedrooms": 4,
+    "bathrooms": 4
+  }
+]

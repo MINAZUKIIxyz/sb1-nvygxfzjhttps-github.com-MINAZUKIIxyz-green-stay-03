@@ -1,0 +1,41 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#f8f9fa" stroke="#dee2e6" stroke-width="2"/>
+  <text x="400" y="30" text-anchor="middle" font-family="Arial" font-size="14" fill="#333">Green Stay - Packages Wireframe A</text>
+  
+  <!-- Header -->
+  <rect x="20" y="50" width="760" height="50" fill="#e9ecef" stroke="#adb5bd"/>
+  <text x="50" y="80" font-family="Arial" font-size="12">Header Navigation</text>
+  
+  <!-- Page Title -->
+  <rect x="20" y="120" width="760" height="60" fill="#d4edda" stroke="#28a745"/>
+  <text x="400" y="155" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold">Package Plans Title</text>
+  
+  <!-- Package Cards (4 columns) -->
+  <rect x="20" y="200" width="180" height="280" fill="#fff3cd" stroke="#ffc107"/>
+  <text x="110" y="220" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold">Basic</text>
+  <text x="110" y="240" text-anchor="middle" font-family="Arial" font-size="12">$150</text>
+  <text x="50" y="260" font-family="Arial" font-size="10">✓ Feature 1</text>
+  <text x="50" y="280" font-family="Arial" font-size="10">✓ Feature 2</text>
+  <text x="50" y="300" font-family="Arial" font-size="10">✓ Feature 3</text>
+  <rect x="40" y="440" width="120" height="30" fill="#28a745" stroke="#1e7e34"/>
+  <text x="100" y="460" text-anchor="middle" font-family="Arial" font-size="10" fill="white">Select</text>
+  
+  <rect x="220" y="200" width="180" height="280" fill="#d1ecf1" stroke="#17a2b8"/>
+  <text x="310" y="220" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold">Medium</text>
+  <text x="310" y="240" text-anchor="middle" font-family="Arial" font-size="12">$350</text>
+  <rect x="230" y="180" width="160" height="20" fill="#ffc107" stroke="#e0a800"/>
+  <text x="310" y="195" text-anchor="middle" font-family="Arial" font-size="8">POPULAR</text>
+  
+  <rect x="420" y="200" width="180" height="280" fill="#f8d7da" stroke="#dc3545"/>
+  <text x="510" y="220" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold">Premium</text>
+  <text x="510" y="240" text-anchor="middle" font-family="Arial" font-size="12">$750</text>
+  
+  <rect x="620" y="200" width="160" height="280" fill="#e2e3e5" stroke="#6c757d"/>
+  <text x="700" y="220" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold">Custom</text>
+  <text x="700" y="240" text-anchor="middle" font-family="Arial" font-size="12">Quote</text>
+  
+  <!-- Comparison Table -->
+  <rect x="20" y="500" width="760" height="80" fill="#f8f9fa" stroke="#dee2e6"/>
+  <text x="50" y="520" font-family="Arial" font-size="12" font-weight="bold">Feature Comparison Table</text>
+  <text x="50" y="540" font-family="Arial" font-size="10">Transport | Food | Tours | Support | etc.</text>
+</svg>

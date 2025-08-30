@@ -1,0 +1,28 @@
+<svg width="800" height="800" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" fill="#f8f9fa" stroke="#dee2e6" stroke-width="2"/>
+  <text x="400" y="30" text-anchor="middle" font-family="Arial" font-size="14" fill="#333">Green Stay - Packages Wireframe B</text>
+  
+  <!-- Header -->
+  <rect x="20" y="50" width="760" height="50" fill="#e9ecef" stroke="#adb5bd"/>
+  <text x="50" y="80" font-family="Arial" font-size="12">Header Navigation</text>
+  
+  <!-- Hero Section -->
+  <rect x="20" y="120" width="760" height="100" fill="#d1ecf1" stroke="#17a2b8"/>
+  <text x="400" y="175" text-anchor="middle" font-family="Arial" font-size="16">Package Selection Hero</text>
+  
+  <!-- Package Cards (Stacked/List Style) -->
+  <rect x="20" y="240" width="760" height="120" fill="#fff3cd" stroke="#ffc107"/>
+  <text x="50" y="270" font-family="Arial" font-size="14" font-weight="bold">Basic Package - $150</text>
+  <text x="50" y="290" font-family="Arial" font-size="10">Description and key features...</text>
+  <rect x="650" y="320" width="100" height="30" fill="#28a745"/>
+  
+  <rect x="20" y="380" width="760" height="120" fill="#d1ecf1" stroke="#17a2b8"/>
+  <text x="50" y="410" font-family="Arial" font-size="14" font-weight="bold">Medium Package - $350 (POPULAR)</text>
+  <rect x="20" y="360" width="100" height="20" fill="#ffc107"/>
+  
+  <rect x="20" y="520" width="760" height="120" fill="#f8d7da" stroke="#dc3545"/>
+  <text x="50" y="550" font-family="Arial" font-size="14" font-weight="bold">Premium Package - $750</text>
+  
+  <rect x="20" y="660" width="760" height="120" fill="#e2e3e5" stroke="#6c757d"/>
+  <text x="50" y="690" font-family="Arial" font-size="14" font-weight="bold">Custom Package - Let's Talk</text>
+</svg>

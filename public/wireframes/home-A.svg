@@ -1,0 +1,33 @@
+<svg width="800" height="1200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1200" fill="#f8f9fa" stroke="#dee2e6" stroke-width="2"/>
+  <text x="400" y="30" text-anchor="middle" font-family="Arial" font-size="14" fill="#333">Green Stay - Home Wireframe A</text>
+  
+  <!-- Header -->
+  <rect x="20" y="50" width="760" height="60" fill="#e9ecef" stroke="#adb5bd"/>
+  <text x="50" y="85" font-family="Arial" font-size="12">Logo + Navigation</text>
+  
+  <!-- Hero Section -->
+  <rect x="20" y="130" width="760" height="300" fill="#d1ecf1" stroke="#17a2b8"/>
+  <text x="400" y="280" text-anchor="middle" font-family="Arial" font-size="16" fill="#0c5460">Hero: Large Image + CTA</text>
+  
+  <!-- Features -->
+  <text x="50" y="460" font-family="Arial" font-size="14" font-weight="bold">Features (4 columns)</text>
+  <rect x="20" y="480" width="180" height="120" fill="#d4edda" stroke="#28a745"/>
+  <rect x="220" y="480" width="180" height="120" fill="#d4edda" stroke="#28a745"/>
+  <rect x="420" y="480" width="180" height="120" fill="#d4edda" stroke="#28a745"/>
+  <rect x="620" y="480" width="160" height="120" fill="#d4edda" stroke="#28a745"/>
+  
+  <!-- Featured Rentals -->
+  <text x="50" y="640" font-family="Arial" font-size="14" font-weight="bold">Featured Rentals (3 columns)</text>
+  <rect x="20" y="660" width="240" height="200" fill="#fff3cd" stroke="#ffc107"/>
+  <rect x="280" y="660" width="240" height="200" fill="#fff3cd" stroke="#ffc107"/>
+  <rect x="540" y="660" width="240" height="200" fill="#fff3cd" stroke="#ffc107"/>
+  
+  <!-- CTA Section -->
+  <rect x="20" y="880" width="760" height="150" fill="#d1ecf1" stroke="#17a2b8"/>
+  <text x="400" y="955" text-anchor="middle" font-family="Arial" font-size="16">Call to Action Banner</text>
+  
+  <!-- Footer -->
+  <rect x="20" y="1050" width="760" height="120" fill="#e9ecef" stroke="#adb5bd"/>
+  <text x="50" y="1110" font-family="Arial" font-size="12">Footer Links + Contact Info</text>
+</svg>

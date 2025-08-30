@@ -1,0 +1,38 @@
+<svg width="800" height="1200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1200" fill="#f8f9fa" stroke="#dee2e6" stroke-width="2"/>
+  <text x="400" y="30" text-anchor="middle" font-family="Arial" font-size="14" fill="#333">Green Stay - Home Wireframe B</text>
+  
+  <!-- Header -->
+  <rect x="20" y="50" width="760" height="60" fill="#e9ecef" stroke="#adb5bd"/>
+  <text x="50" y="85" font-family="Arial" font-size="12">Centered Logo + Hamburger Menu</text>
+  
+  <!-- Hero Section (Split) -->
+  <rect x="20" y="130" width="370" height="250" fill="#d1ecf1" stroke="#17a2b8"/>
+  <text x="205" y="255" text-anchor="middle" font-family="Arial" font-size="14">Hero Text</text>
+  <rect x="410" y="130" width="370" height="250" fill="#f8d7da" stroke="#dc3545"/>
+  <text x="595" y="255" text-anchor="middle" font-family="Arial" font-size="14">Hero Image</text>
+  
+  <!-- Stats Row -->
+  <rect x="20" y="400" width="760" height="80" fill="#d4edda" stroke="#28a745"/>
+  <text x="400" y="445" text-anchor="middle" font-family="Arial" font-size="14">Statistics Row (4 items)</text>
+  
+  <!-- About Section -->
+  <rect x="20" y="500" width="370" height="200" fill="#fff3cd" stroke="#ffc107"/>
+  <text x="205" y="600" text-anchor="middle" font-family="Arial" font-size="14">About Text Block</text>
+  <rect x="410" y="500" width="370" height="200" fill="#f8d7da" stroke="#dc3545"/>
+  <text x="595" y="600" text-anchor="middle" font-family="Arial" font-size="14">Feature Grid</text>
+  
+  <!-- Featured Rentals (List Style) -->
+  <text x="50" y="730" font-family="Arial" font-size="14" font-weight="bold">Featured Rentals (List)</text>
+  <rect x="20" y="750" width="760" height="80" fill="#e2e3e5" stroke="#6c757d"/>
+  <rect x="20" y="840" width="760" height="80" fill="#e2e3e5" stroke="#6c757d"/>
+  <rect x="20" y="930" width="760" height="80" fill="#e2e3e5" stroke="#6c757d"/>
+  
+  <!-- Newsletter -->
+  <rect x="20" y="1030" width="760" height="100" fill="#d1ecf1" stroke="#17a2b8"/>
+  <text x="400" y="1080" text-anchor="middle" font-family="Arial" font-size="14">Newsletter Signup</text>
+  
+  <!-- Footer -->
+  <rect x="20" y="1140" width="760" height="50" fill="#343a40" stroke="#495057"/>
+  <text x="50" y="1165" font-family="Arial" font-size="12" fill="white">Minimal Footer</text>
+</svg>

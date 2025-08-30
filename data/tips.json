@@ -1,0 +1,58 @@
+[
+  {
+    "id": "water-conservation",
+    "title": "Suvni Tejash Usullari",
+    "category": "conservation",
+    "excerpt": "Sayohat paytida suvni qanday tejash mumkin",
+    "content": "Sayohat paytida suvni tejash muhim ekologik mas'uliyatdir. Qisqa dush qabul qiling, suvni qayta ishlating va mahalliy suv manbalarini himoya qiling.",
+    "tips": [
+      "Dushni 5 daqiqaga cheklang",
+      "Suvli idishlardan qayta foydalaning",
+      "Mahalliy suv sifatini tekshiring",
+      "Suv tejovchi jihozlardan foydalaning"
+    ],
+    "publishedAt": "2024-01-15"
+  },
+  {
+    "id": "eco-friendly-transport",
+    "title": "Ekologik Transport Tanlash",
+    "category": "transport",
+    "excerpt": "Sayohatda ekologik transport variantlari",
+    "content": "Transport tanlovi muhit ta'siriga katta ta'sir ko'rsatadi. Elektr transport, velosiped va jamoat transportidan foydalaning.",
+    "tips": [
+      "Elektr avtomobillarni ijara qiling",
+      "Jamoat transportidan foydalaning",
+      "Yurish va velosipedni afzal ko'ring",
+      "Carbon offset dasturlariga qo'shiling"
+    ],
+    "publishedAt": "2024-01-10"
+  },
+  {
+    "id": "local-food-choices",
+    "title": "Mahalliy Ovqat Tanlash",
+    "category": "food",
+    "excerpt": "Mahalliy va organik ovqatlar afzalliklari",
+    "content": "Mahalliy ovqatlarni tanlash transport sarfini kamaytiradi va mahalliy iqtisodiyotni qo'llab-quvvatlaydi.",
+    "tips": [
+      "Mahalliy bozorlardan xarid qiling",
+      "Mavsumiy mahsulotlarni tanlang",
+      "Organik sertifikatlangan ovqatlar",
+      "Oziq-ovqat chiqindilarini kamaytiring"
+    ],
+    "publishedAt": "2024-01-05"
+  },
+  {
+    "id": "waste-reduction",
+    "title": "Chiqindilarni Kamaytirish",
+    "category": "waste",
+    "excerpt": "Sayohatda zero waste yondashuvini qo'llash",
+    "content": "Zero waste yondashuvini qo'llash orqali sayohat paytida chiqindilarni minimumga yetkazish mumkin.",
+    "tips": [
+      "Qayta ishlatiluvchi idishlar olib boring",
+      "Plastik paketlardan voz keching",
+      "Mahalliy qayta ishlash markazlarini toping",
+      "Digital chiptalar va xaritalar ishlatting"
+    ],
+    "publishedAt": "2024-01-01"
+  }
+]

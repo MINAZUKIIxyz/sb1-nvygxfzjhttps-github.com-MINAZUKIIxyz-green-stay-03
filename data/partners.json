@@ -1,0 +1,34 @@
+[
+  {
+    "id": "green-transport-uz",
+    "name": "Green Transport Uzbekistan",
+    "category": "transport",
+    "description": "Elektr transport xizmatlari va EV zaryadlash stantsiyalari",
+    "website": "https://greentransport.uz",
+    "services": ["EV Rental", "Airport Transfer", "City Tours"]
+  },
+  {
+    "id": "organic-farms-collective",
+    "name": "Organic Farms Collective",
+    "category": "food",
+    "description": "Mahalliy organik fermalar birlashmasi",
+    "website": "https://organicfarms.uz",
+    "services": ["Farm Tours", "Organic Food Supply", "Cooking Classes"]
+  },
+  {
+    "id": "eco-adventures-uz",
+    "name": "Eco Adventures Uzbekistan",
+    "category": "activities",
+    "description": "Ekologik sayohat va faoliyatlar tashkil etuvchi kompaniya",
+    "website": "https://ecoadventures.uz",
+    "services": ["Hiking Tours", "Wildlife Watching", "Photography Tours"]
+  },
+  {
+    "id": "sustainable-crafts",
+    "name": "Sustainable Crafts Workshop",
+    "category": "culture",
+    "description": "An'anaviy hunarmandchilik va barqaror san'at",
+    "website": "https://sustainablecrafts.uz",
+    "services": ["Craft Workshops", "Cultural Tours", "Artisan Products"]
+  }
+]
